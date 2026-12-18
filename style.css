@@ -122,3 +122,19 @@ footer{
         grid-template-columns: 1fr;
     }
 }
+
+.search-result {
+    display: block;
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    color: #182e3b;
+    text-decoration: none;
+    
+}
+
+.search-result:hover{
+    background-color: #e5ebee;
+}
+

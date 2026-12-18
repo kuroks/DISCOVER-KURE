@@ -100,6 +100,13 @@ footer{
     padding: 20px;
 
 }
+.Information {
+    padding: 50px 30px;
+    text-align: center;
+    background-color: #e5ebee;
+
+}
+
 /* for smartphone */
 
 @media (max-width: 700px) {

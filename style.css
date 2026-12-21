@@ -156,7 +156,7 @@ footer{
     background: rgba(0,0,0,0.5);
     opacity: 0;
     visibility: hidden;
-    trasition: 0.3s;
+    transition: 0.3s;
 z-index: 999;
 }
 
@@ -179,7 +179,7 @@ z-index: 999;
 }
 
 /*menu links*/
-,side-menu a {
+.side-menu a {
     display: block;
     padding: 15px 0;
     color: #182e3b;
@@ -193,7 +193,7 @@ z-index: 999;
     
 }
 
-.close-buttun{
+.close-button{
     float:right;
     font-size:32px;
     background:none;
@@ -203,7 +203,7 @@ z-index: 999;
 }
 /*Open state*/
 .side-menu.open{
-    transform:translatesX(0);
+    transform:translateX(0);
     
 }
 

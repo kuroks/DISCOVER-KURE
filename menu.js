@@ -39,6 +39,7 @@ const searchInput=document.querySelector("#siteSearchInput");
 
 openSearch.addEventListener("click", function(){
   searchDialog.showModal();
+  searchInput.focus();
   
 });
 closeSearch.addEventListener("click", function(){

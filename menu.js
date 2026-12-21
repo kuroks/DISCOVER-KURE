@@ -29,3 +29,18 @@ document.addEventListener("keydown", function(event){
     closeMenu();
   }
 });
+
+/*EXPLOR search model*/
+
+const openSearch=document.querySelector("#openSearch");
+const closeSearch=document.querySelector("#closeSearch");
+const searchDialog=document.querySelector("#searchDialog");
+const searchInput=document.querySelector("#searchInput");
+
+openSearch.addEventListener("click", function(){
+  searchDialog.showModel();
+  searchInput.focus();
+});
+closeSearch.addEventlistener("click", function(){
+  searxhDialog.close();
+});

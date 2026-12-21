@@ -38,9 +38,9 @@ const searchDialog=document.querySelector("#searchDialog");
 const searchInput=document.querySelector("#searchInput");
 
 openSearch.addEventListener("click", function(){
-  searchDialog.showModel();
+  searchDialog.showModa1();
   searchInput.focus();
 });
 closeSearch.addEventlistener("click", function(){
-  searxhDialog.close();
+  searchDialog.close();
 });

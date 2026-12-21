@@ -138,3 +138,48 @@ footer{
     background-color: #e5ebee;
 }
 
+/*ABOUT dropdown menu */
+
+.about-menu {
+    position: relative;
+    display: inline-block;
+    margin-left: 25px;
+    
+}
+
+.about-menu summary {
+    color: white;
+    cursor: pointer;
+    list-style: none;
+    
+}
+
+.about-menu summary::-webkit-details-marker{
+    display: none;
+}
+
+.about-dropdown{
+    position: absolute;
+    top: 30px;
+    right: 0;
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 12px #00000030;
+    z-index: 100;
+    
+}
+
+.about-dropdown a {
+    display: block;
+    padding: 12px;
+    margin: 0;
+    color: #182e3b;
+    text-decoration: none;
+    
+}
+
+.about-dropdown a:hover {
+    background-color: #e5ebee;
+}
+

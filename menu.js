@@ -35,12 +35,12 @@ document.addEventListener("keydown", function(event){
 const openSearch=document.querySelector("#openSearch");
 const closeSearch=document.querySelector("#closeSearch");
 const searchDialog=document.querySelector("#searchDialog");
-const searchInput=document.querySelector("#searchInput");
+const searchInput=document.querySelector("#sitesearchInput");
 
 openSearch.addEventListener("click", function(){
-  searchDialog.showModa1();
+  searchDialog.showModal();
   searchInput.focus();
 });
-closeSearch.addEventlistener("click", function(){
+closeSearch.addEventListener("click", function(){
   searchDialog.close();
 });

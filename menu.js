@@ -9,14 +9,14 @@ function openMenu() {
   sideMenu.classList.add("open");
   overlay.classList.add("open");
   sideMenu.inert=false;
-  menuButton.setAttribute("aria-expand", "true");
+  menuButton.setAttribute("aria-expanded", "true");
   
 } 
 function closeMenu() {
   sideMenu.classList.remove("open");
   overlay.classList.remove("open");
   sideMenu.inert=true;
-  menuButton.setAttribute("aria-expandeded", "false");
+  menuButton.setAttribute("aria-expanded", "false");
   menuButton.focus();
   
 }
@@ -35,7 +35,7 @@ document.addEventListener("keydown", function(event){
 const openSearch=document.querySelector("#openSearch");
 const closeSearch=document.querySelector("#closeSearch");
 const searchDialog=document.querySelector("#searchDialog");
-const searchInput=document.querySelector("#sitesearchInput");
+const searchInput=document.querySelector("#siteSearchInput");
 
 openSearch.addEventListener("click", function(){
   searchDialog.showModal();

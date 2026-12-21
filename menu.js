@@ -2,21 +2,21 @@
 
 const menuButton=document.querySelector("#menuButton");
 const closeButton=document.querySelector("#closeButton")
-const sideMenu=document.querySelector("#seideMenu")
+const sideMenu=document.querySelector("#sideMenu")
 const overlay=document.querySelector("#menuOverlay")
 
 function openMenu() {
   sideMenu.classList.add("open");
   overlay.classList.add("open");
-  sideMenu.insert=false;
+  sideMenu.inert=false;
   menuButton.setAttribute("aria-expand", "true");
   
 } 
 function closeMenu() {
   sideMenu.classList.remove("open");
   overlay.classList.remove("open");
-  sideMenu.insert=true;
-  menuButton.setAttribute("aria-expand", "false");
+  sideMenu.inert=true;
+  menuButton.setAttribute("aria-expanded", "false");
   menuButton.focus();
   
 }
@@ -24,8 +24,7 @@ function closeMenu() {
 menuButton.addEventListener("click", openMenu);
 closeButton.addEventListener("click", closeMenu);
 overlay.addEventListener("click", closeMenu);
-overlay.addEventListener("click", closeMenu);
-document.addEventLisetener("keydown", function(event){
+document.addEventListener("keydown", function(event){
   if (event.key==="Escape"){
     closeMenu();
   }

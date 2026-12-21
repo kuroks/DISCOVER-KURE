@@ -16,7 +16,7 @@ function closeMenu() {
   sideMenu.classList.remove("open");
   overlay.classList.remove("open");
   sideMenu.inert=true;
-  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.setAttribute("aria-expandeded", "false");
   menuButton.focus();
   
 }

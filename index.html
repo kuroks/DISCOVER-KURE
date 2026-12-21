@@ -14,7 +14,10 @@
         <h2>DISCOVER KURE</h2>
 
         <nav>
-            <a href="search.html">EXPLORE</a>
+            <button id="openSearch" type="button">
+                EXPLOR
+            </button>
+        
             
             <button id="menuButton"
                 aria-expanded="false"
@@ -24,6 +27,23 @@
         </nav>
         
     </header>
+        <dialog id="searchDialog" class="search-dialog">
+            <div class="search-header">
+                <h2>Search DISCOVER KURE</h2>
+
+                <button id="closeSearch" type="button">
+                      ×
+                </button>
+            </div>
+
+            <input
+                type="search"
+                id="siteSearchInput"
+                placeholder="Search everything.."
+                aria-label="Search this website"
+                >
+        </dialog>
+        
         <!-- Background overlay -->
 <div id="menuOverlay" class="menu-overlay"></div>
 

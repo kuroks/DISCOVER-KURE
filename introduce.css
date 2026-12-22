@@ -177,8 +177,9 @@ border-radius:5px;
   .ending h2{
      font-family:Georgia, "Times New Roman", serif;
      font-weight: normal;
-     margin:20px, auto;
      max-width:950px;
+     margin: 20px;
+     text-align: center;
      font-size:clamp(32px,6vw,65px);
      line-height:1.2;    
        }

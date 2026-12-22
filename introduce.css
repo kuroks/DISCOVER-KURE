@@ -12,7 +12,14 @@
         margin: 0;
 font-family: Arial, sans-serif;
 color:#20323b;
-background: #f5f1e9;
+background: 
+     repeating-linear-gradient(
+          0deg,
+          transparent 0px,
+          transparent 39px,
+          rgba(100, 80, 60, 0.035) 40px
+          ),
+     #f5f1e9;
 line-height:1.8;
         }
 
@@ -40,7 +47,12 @@ letter-spacing: 1px;
 /*HERO*/
 .hero{
   min-height:75vh;
-background:#102a38;
+background:
+     radial=gradient(
+          circle at 85% 20&,
+          #3d5960 0%,
+          #102a38 65%,
+          );
 color:white;
 display:flex;
 flex-direction:column;
@@ -50,14 +62,17 @@ padding:60px 20px;
 }
 
 .eyebrow{
+     font-family: Arial, sans-serif;
   color:#dca878;
   letter-spacing:3px;
 font-size:12px;
 font-weight:bold;
 }
-
+/*MAIN TITLE*/
 .hero h1{
-  font-size: clamp(42px,8vw, 90px);
+     font-familly:Georgia, "Times New Roman", serif;
+  font-size: clamp(54px,9vw, 120px);
+     font-weight: normal;
   line-height: 1.15;
   margin:20px 0;
   max-width:950px;
@@ -66,8 +81,11 @@ font-weight:bold;
   color:#dca878;
   font-style:italic;
 }
-
+/*SUB TITLE*/
 .hero p {
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 17px;
+     line-height: 1.7;
   color:#c1d1d8;
   max-width:650px;
   }
@@ -115,6 +133,7 @@ line-height:1;
 }
 
 .chapter-label{
+     font-family: Arial, sans-serif;
   color:#a47753;
   letter-spacing:2px;
 font-size:12px;
@@ -127,6 +146,9 @@ font-weight:bold;
   margin:10px 0 20px;
 }
 
+.chapter h3{
+     font-family: Georgia, serif;
+}
 .chapter p{
   font-size:16px;
 color:#53636a;

@@ -30,6 +30,7 @@ align-items:center;
 padding:25px 7%;
 background:#102a38;
 border-bottom: 1px solid #dca878;
+border-Top:1px solid #dca878;
 }
 .header a {
   color:white;
@@ -176,7 +177,7 @@ border-radius:5px;
   .ending h2{
      font-family:Georgia, "Times New Roman", serif;
      font-weight: normal;
-     margin:20px auto;
+     padding: center;
      max-width:950px;
      font-size:clamp(32px,6vw,65px);
      line-height:1.2;    

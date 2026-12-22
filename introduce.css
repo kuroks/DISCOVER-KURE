@@ -24,11 +24,12 @@ line-height:1.8;
 
 /*HEADER*/
 .header{
-  display:flex;
+display:flex;
 justify-content:space-between;
 align-items:center;
 padding:25px 7%;
 background:#102a38;
+border-bottom: 1px solid #dca878;
 }
 .header a {
   color:white;

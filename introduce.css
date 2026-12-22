@@ -96,7 +96,7 @@ margin:auto;
 .section-title {
   text-align: center;
 font-size:35px;
-margin-buttom:80px;
+margin-bottom:80px;
 }
 
 .chapter{
@@ -104,7 +104,7 @@ margin-buttom:80px;
 grid-template-columns:90px 1fr;
 gap:25px;
 padding:45px 0;
-border-button:1px solid #d8d1c5;
+border-bottom:1px solid #d8d1c5;
 }
 
 .chapter-number{
@@ -169,7 +169,7 @@ border-radius:5px;
     margin-top:25px;
     color:#dca878;
     text-decoration:none;
-    border-buttom:1px solid #dca878;
+    border-bottom:1px solid #dca878;
   }
 
 /*FOR MOBILE*/

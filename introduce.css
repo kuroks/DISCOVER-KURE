@@ -16,7 +16,7 @@ background:
           0deg,
           transparent 0px,
           transparent 39px,
-          rgba(100, 80, 60, 0.035) 40px
+          rgba(100, 80, 60, 0.09) 40px
           ),
      #f5f1e9;
 line-height:1.8;
@@ -174,14 +174,12 @@ border-radius:5px;
   }
 
   .ending h2{
-       font-family:Georgia, "Times New Roman", serif;
+     font-family:Georgia, "Times New Roman", serif;
      font-weight: normal;
-       
-     margin:20px 0;
+     margin:20px auto;
      max-width:950px;
-       
-       font-size:clamp(32px,6vw,65px);
-    line-height:1.2;    
+     font-size:clamp(32px,6vw,65px);
+     line-height:1.2;    
        }
 
   .ending a {

@@ -1,5 +1,4 @@
 
-<style>
       * {
         box-sizing: border-box;
         
@@ -11,7 +10,7 @@
 
         body{
         margin: 0;
-font-familly: Arial, sans-serif;
+font-family: Arial, sans-serif;
 color:#20323b;
 background: #f5f1e9;
 line-height:1.8;
@@ -23,7 +22,7 @@ line-height:1.8;
   display:flex;
 justify-content:space-between;
 align-items:center;
-pdding:25px 7%;
+padding:25px 7%;
 background:#102a38;
 
 }
@@ -47,7 +46,7 @@ display:flex;
 flex-direction:column;
 justify-content:center;
 align-items:center;
-padding:60px20px;
+padding:60px 20px;
 }
 
 .eyebrow{
@@ -65,7 +64,7 @@ font-weight:bold;
 }
 .hero h1 span{
   color:#dca878;
-  font-styale:italic;
+  font-style:italic;
 }
 
 .hero p {
@@ -79,7 +78,7 @@ padding:13px 25px;
 border:1px solid #dca878;
   color:#dca878;
 text-decoration:none;
-transtion:0.3s;
+transition:0.3s;
 }
 .hero-button:hover{
   background:#dca878;
@@ -95,16 +94,17 @@ margin:auto;
 }
 
 .section-title {
-  text-aligh: center;
+  text-align: center;
 font-size:35px;
-margin-button:80px;
+margin-buttom:80px;
+}
 
 .chapter{
   display:grid;
-grid-temlate-colums:90px 1fr;
+grid-template-columns:90px 1fr;
 gap:25px;
 padding:45px 0;
-border-button:1px so;od #d8d1c5;
+border-button:1px solid #d8d1c5;
 }
 
 .chapter-number{
@@ -139,7 +139,7 @@ min-height:250px;
 background:#e4ddd1;
 display:flex;
 align-items:center;
-justufy-content: center;
+justify-content: center;
 color:#8f8172;
 border-radius:5px;
 }
@@ -149,7 +149,7 @@ border-radius:5px;
   max-height:500px;
   object-fit:cover;
   border-radius:5px;
-  margin:25px0;
+  margin:25px 0;
 }
   /*ENDING*/
   .ending{
@@ -169,7 +169,7 @@ border-radius:5px;
     margin-top:25px;
     color:#dca878;
     text-decoration:none;
-    border-button:1px solid #dca878;
+    border-buttom:1px solid #dca878;
   }
 
 /*FOR MOBILE*/
@@ -192,5 +192,3 @@ border-radius:5px;
                 font-size: 30px;
             }
 }
-
-</style>
